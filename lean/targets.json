@@ -24,6 +24,30 @@
           "value": "球面着色的圆周间隙判据。"
         }
       },
+      "review": {
+        "boundary_cases": "Check positive dimensions and lengths and the endpoints included by each exact source definition.",
+        "correspondence": {
+          "conclusion": "The red and blue avoidance tests compare the relevant maximum gaps with the complementary interval lengths. The stated half-period interval gives a sufficient red triple test when $4s<p$.",
+          "correspondence": "The frozen target is the closed declaration ramseyColoringCriterion.",
+          "definitions": "Progressions are indexed by their finite length. Squared spacings and circular gaps are those in the cited section.",
+          "hypotheses": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+          "reviewer": "site-review-9tdBv7Z20YuS0htYeDT31HXdp4ALh2plF08hX5tB960",
+          "scope": "Lemma 2.2, page 3",
+          "source_statement": "Lemma 2.2. For the coloring ( 5 ), let $r,M\\geq 2$ and $R,U>0$. (1) If $G_{p,r}(R)\\leq p-s$, then the coloring contains no red $r$ -term progression with spacing $\\sqrt{R}$. (2) If $G_{p,M}(U)\\leq s$, then the coloring contains no blue $M$ -term progression with spacing $\\sqrt{U}$. For red three-term progressions with spacing $\\sqrt{R}$, the simpler condition $R\\in\\left[s,\\frac{p}{2}-s\\right]\\pmod{p/2}$ also suffices, provided that $4s<p$."
+        },
+        "dependencies": "The admitted Mathlib real, finite-set and Euclidean-space definitions.",
+        "domains": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+        "evidence": {
+          "audit_sha256": "d23ce3b5379285990fe976e122712dab951dc93bf3c58643254463cebf1bd6d4",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d96bfd3f35c1af820bc0e1880bf73804f4c468ebcbf4b0262037a5823f305e86"
+        },
+        "nonvacuity": "The paper specifies nonempty input ranges for the displayed proposition.",
+        "preparer": "site-publication-00cecb03e3848ac43ab1b3fafb6fd23c7f9f64b4",
+        "reviewer": "site-review-9tdBv7Z20YuS0htYeDT31HXdp4ALh2plF08hX5tB960",
+        "source_sha256": "8a47c38124efe04906a5ffd8ba02562ef8d20a6d0363bbb6942a6440a357eb8d",
+        "target_digest": "ba51875e71d8d9cad9fc5b80c0a8ca2a56c0c595304a2a8bd4fa07b776e67fbe"
+      },
       "source": {
         "authors": [
           "Hei Chun Leung",
@@ -35,7 +59,7 @@
         "revision": "00cecb03e3848ac43ab1b3fafb6fd23c7f9f64b4",
         "sha256": "8a47c38124efe04906a5ffd8ba02562ef8d20a6d0363bbb6942a6440a357eb8d"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ba51875e71d8d9cad9fc5b80c0a8ca2a56c0c595304a2a8bd4fa07b776e67fbe"
     }
   }
