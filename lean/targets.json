@@ -9,5 +9,34 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-230306-CF96-EuclideanRamseyColoringCriterion",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "The red and blue avoidance tests compare the relevant maximum gaps with the complementary interval lengths. The stated half-period interval gives a sufficient red triple test when $4s<p$.",
+          "title": "Circular-gap criteria for spherical colorings",
+          "value": "Circular-gap criteria for spherical colorings."
+        },
+        "zh": {
+          "statement": "红色和蓝色规避分别由对应最大间隙与互补区间长度的比较保证。当 $4s<p$ 时，指定的半周期区间可保证避开红色三项数列。",
+          "title": "球面着色的圆周间隙判据",
+          "value": "球面着色的圆周间隙判据。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Hei Chun Leung",
+          "Chi Hoi Yip"
+        ],
+        "locator": "Lemma 2.2, page 3",
+        "path": "README.md",
+        "prior_credit": "The cited paper proves this statement using the methods at the given locator.",
+        "revision": "00cecb03e3848ac43ab1b3fafb6fd23c7f9f64b4",
+        "sha256": "8a47c38124efe04906a5ffd8ba02562ef8d20a6d0363bbb6942a6440a357eb8d"
+      },
+      "state": "preparing",
+      "target_digest": "ba51875e71d8d9cad9fc5b80c0a8ca2a56c0c595304a2a8bd4fa07b776e67fbe"
+    }
+  }
 }
