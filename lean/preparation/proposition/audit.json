@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The gap thresholds include equality because the half-open arcs meet without leaving a gap. The simpler red interval also includes its two endpoints.",
+      "clause": "source-claim",
+      "conclusion": "Threshold p minus s excludes all-red progressions, threshold s excludes all-blue progressions, and the stated interval excludes red triples.",
+      "definitions": "Residues below s are red. A progression avoids a monochromatic color when at least one point has the other Boolean value.",
+      "dependencies": "Real floor, integer remainder, closed intervals, Fin-indexed progression points and the defined circular-gap function express the tests.",
+      "hypotheses": "Both lengths are at least two, the red residue count is positive and below p, and only the last test requires four s below p.",
+      "nonvacuity": "For modulus five and red count one the red interval is from one to three halves. Unit squared spacing meets that sufficient test.",
+      "quantifiers": "The target quantifies the modulus, red residue count, dimension, both lengths and both positive squared spacings.",
+      "scope_and_credit": "Leung and Yip prove the exact criteria in Lemma 2.2. The criterion is restricted to their consecutive-residue spherical coloring.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d96bfd3f35c1af820bc0e1880bf73804f4c468ebcbf4b0262037a5823f305e86",
+  "repository": "lean4human/L4H-20261212-230306-CF96-EuclideanRamseyColoringCriterion",
+  "reviewer_operation": "site-review-9tdBv7Z20YuS0htYeDT31HXdp4ALh2plF08hX5tB960",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Page 3 Lemma 2.2 gives three one-way criteria. The Lean target uses the exact floor-residue coloring and retains the complementary red and blue thresholds and the half-period test.",
+  "source_digest": "8a47c38124efe04906a5ffd8ba02562ef8d20a6d0363bbb6942a6440a357eb8d",
+  "target_id": "proposition"
+}
